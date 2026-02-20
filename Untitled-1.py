@@ -10,3 +10,11 @@ def reverse_insertion_sort(A):
         A[j + 1] = key
 
     return A
+
+arr = [4, 1, 5, 2, 3]
+
+print("Unsorted Array:", arr)
+
+sorted_arr = reverse_insertion_sort(arr)
+
+print("Sorted in Reverse:", sorted_arr)
